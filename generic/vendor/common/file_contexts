@@ -628,3 +628,7 @@
 
 # Microdump collector parameters
 /sys/module/microdump_collector/parameters/.*  u:object_r:vendor_sysfs_microdump:s0
+
+# Missing AIDL service labels for sm8450
+/(vendor|system/vendor)/bin/hw/android\.hardware\.boot-service\.qti                 u:object_r:hal_bootctl_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.nfc-service\.nxp                  u:object_r:hal_nfc_default_exec:s0
